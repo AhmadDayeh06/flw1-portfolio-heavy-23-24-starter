@@ -3,48 +3,46 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Me</title>
-
-    <!-- link CSS stylesheet below -->
-    <link rel="stylesheet" href="style.css">
-    
-    <!-- imports JS file -->
-    <script defer src="script.js"></script>
-
-    <!-- imports Google font -->
-    <link href="https://fonts.googleapis.com/css?family=Gugi" rel="stylesheet">
+    <title>Contact - Ahmad Dayeh - Redirecting...</title>
+    <meta http-equiv="refresh" content="0; url=index.html#contact">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #0a0a0a;
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+        .redirect-message {
+            background: #1a1a1a;
+            padding: 2rem;
+            border-radius: 1rem;
+            border: 1px solid #27272a;
+        }
+        .spinner {
+            border: 2px solid #27272a;
+            border-top: 2px solid #00d4ff;
+            border-radius: 50%;
+            width: 30px;
+            height: 30px;
+            animation: spin 1s linear infinite;
+            margin: 1rem auto;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
 </head>
 <body>
-
-  <div class="header"> 
-      <div class ="img"> <img class="personal-img" src="imgOfMe.jpg"> </div>
-    <h2 class = "name-header"> Ahmad Dayeh </h2>
-
-  </div>
-    <!-- Add navbar to link all html pages. -->
-    <nav>
-        <a href="index.html"><button class="btn">Home</button></a>
-        <a href="about.html"><button class="btn">About Me</button></a>
-        <a href="projects.html"><button class="btn">Projects</button></a>
-        <a href="contact.html"><button class="btn">Contact</button></a>
-    </nav>
-
-    <div class="content">
-        <h2>Contact Me</h2>
-
-        <!-- Add contact information -->
-        <p>Email: <a href="mailto:ahmaddayeh191@gmail.com">ahmaddayeh191@gmail.com</a></p>
-        <p>LinkedIn: <a href="https://www.linkedin.com/in/ahmad-dayeh-482b7719b" target="_blank">Ahmad Dayeh</a></p>
-        <p>GitHub: <a href="https://github.com/AhmadDayeh06" target="_blank">AhmadDayeh06</a></p>
-
-        <!-- Add any other contact information or message you want to include -->
+    <div class="redirect-message">
+        <h2>Redirecting to Contact Section...</h2>
+        <div class="spinner"></div>
+        <p>If you're not redirected automatically, <a href="index.html#contact" style="color: #00d4ff;">click here</a>.</p>
     </div>
-    <br>
-    <br>
 </body>
-
-<!-- Add a footer to your website for it to look more authentic. -->
-<footer>
-    <p>&copy; Ahmad Dayeh 2024</p>
-</footer>
 </html>
