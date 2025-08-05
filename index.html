@@ -1,61 +1,327 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Update Title</title>
+    <title>Ahmad Dayeh - Physics Student & Researcher</title>
+    <meta name="description" content="Ahmad Dayeh - Physics student at UIUC with expertise in machine learning, research, and semiconductor engineering">
     
-    <!-- link CSS stylesheet below -->
+    <!-- CSS -->
     <link rel="stylesheet" href="style.css">
     
-    <!-- imports JS file -->
+    <!-- JavaScript -->
     <script defer src="script.js"></script>
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">AD</div>
+                <nav>
+                    <a href="#home" class="nav-link">Home</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#experience" class="nav-link">Experience</a>
+                    <a href="#projects" class="nav-link">Projects</a>
+                    <a href="#skills" class="nav-link">Skills</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </nav>
+            </div>
+        </div>
+    </header>
 
-    <!-- imports Google font -->
-    <link href="https://fonts.googleapis.com/css?family=Gugi" rel="stylesheet">
-  </head>  
-  <body>
-    <!-- Add navbar to link all html pages. -->
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text animate-fade-in-left">
+                    <h1>Ahmad Dayeh</h1>
+                    <p class="subtitle">Physics Student & Researcher</p>
+                    <p class="description">
+                        Passionate physics student at UIUC exploring the intersection of quantum mechanics, 
+                        machine learning, and semiconductor engineering. Currently working on galaxy classification 
+                        and graphene oxide research.
+                    </p>
+                    <div class="btn-group">
+                        <a href="#contact" class="btn btn-primary">
+                            <i class="fas fa-envelope"></i>
+                            Get In Touch
+                        </a>
+                        <a href="#projects" class="btn btn-secondary">
+                            <i class="fas fa-code"></i>
+                            View Projects
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image animate-fade-in-right">
+                    <img src="imgOfMe.jpg" alt="Ahmad Dayeh" class="profile-img">
+                </div>
+            </div>
+        </div>
+    </section>
 
-    <!-- Add a header with your name. -->
-    <!-- Add a headshot (this could also be on your about or contact page instead). -->
-    <div class="header"> 
-      <div class ="img"> <img class="personal-img" src="imgOfMe.jpg"> </div>
-    <h2 class = "name-header"> Ahmad Dayeh </h2>
-   
-  </div>
-    <nav>
-        <a href="index.html"><button class="btn">Home</button></a>
-        <a href="about.html"><button class="btn">About Me</button></a>
-        <a href="projects.html"><button class="btn">Projects</button></a>
-        <a href="contact.html"><button class="btn">Contact</button></a>
-     </nav>
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="card animate-fade-in-up">
+                <div class="card-header">
+                    <div class="card-icon">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <h2>About Me</h2>
+                </div>
+                <div class="grid grid-2">
+                    <div>
+                        <h3>Education</h3>
+                        <p><strong>University of Illinois Urbana-Champaign</strong></p>
+                        <p>Bachelor's of Science in Physics</p>
+                        <p>Minor in Semiconductor Engineering</p>
+                        <p>Expected Graduation: 2028</p>
+                        <p><strong>Current Status:</strong> James Scholar (3.50+ GPA)</p>
+                    </div>
+                    <div>
+                        <h3>Current Focus</h3>
+                        <p>I'm currently immersed in advanced physics coursework including Quantum Mechanics, 
+                        Thermal Physics, and Classical Mechanics. My research interests span from machine learning 
+                        applications in astrophysics to semiconductor engineering and materials science.</p>
+                        <p>I'm passionate about bridging the gap between theoretical physics and practical applications, 
+                        particularly in the fields of quantum computing and renewable energy technologies.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-    <div class="content">
-        <p>Welcome to my digital Portfolio!</p>
-        <p>Feel free to explore my accomplishments, skills, personality, and contact me.</p>
-      <p> Current position: Fellow with Code Nation at Grubhub.</p>
-      
-    </div>
-    <br>
-    <br>
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+        <div class="container">
+            <h2 class="animate-fade-in-up">Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item animate-fade-in-up">
+                    <div class="timeline-date">June 2025 - August 2025</div>
+                    <div class="timeline-title">Automation, Scale-up, and Marketing Intern</div>
+                    <div class="timeline-company">Grapherry</div>
+                    <p>• Analyzed Graphene Oxide purity using Raman Microscopy</p>
+                    <p>• Built Arduino-powered automated reactors to optimize production efficiency</p>
+                    <p>• Developed and tested cement additives using hydraulic press for R&D</p>
+                    <p>• Led market research and survey design to improve customer satisfaction</p>
+                </div>
 
+                <div class="timeline-item animate-fade-in-up">
+                    <div class="timeline-date">February 2025 - May 2025</div>
+                    <div class="timeline-title">ML for Spiral Galaxies Classification</div>
+                    <div class="timeline-company">Honors Project - Top 5 Ranking</div>
+                    <p>• Created machine learning model to classify galaxies by morphology using NASA and Kaggle datasets</p>
+                    <p>• Utilized Python, Jupyter Notebook, Google Colab, and Matplotlib for data preprocessing and visualization</p>
+                    <p>• Implemented data cleaning and feature extraction techniques to enhance prediction accuracy</p>
+                </div>
 
-  </body>
+                <div class="timeline-item animate-fade-in-up">
+                    <div class="timeline-date">October 2023 - May 2024</div>
+                    <div class="timeline-title">Code Nation Fellow</div>
+                    <div class="timeline-company">Grubhub</div>
+                    <p>• Developed professional programming skills in JavaScript, HTML, and CSS through mentorship</p>
+                    <p>• Worked on personal and professional group projects to create more opportunities in STEM</p>
+                </div>
 
-<!-- Add a footer to your website for it to look more authentic. -->
-  <footer>
-    <p>&copy; Ahmad Dayeh 2025</p>
-  </footer>
+                <div class="timeline-item animate-fade-in-up">
+                    <div class="timeline-date">June 2023 - August 2023</div>
+                    <div class="timeline-title">Research Intern</div>
+                    <div class="timeline-company">Illinois Science and Technology Coalition</div>
+                    <p>• Led team of four to research Neuromyelitis Optica Spectrum Disorder (NMOSD)</p>
+                    <p>• Created website providing personalized healthcare for NMOSD patients</p>
+                    <p>• Proposed business model to fund Health Economics Outcomes Research (HEOR)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="animate-fade-in-up">Featured Projects</h2>
+            <div class="grid grid-3">
+                <div class="project-card animate-fade-in-up">
+                    <div class="project-image">
+                        <i class="fas fa-galaxy"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Galaxy Classification ML</h3>
+                        <p class="project-description">
+                            Machine learning model for classifying spiral galaxies using NASA datasets. 
+                            Ranked in top 5 projects out of 25+ submissions.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">TensorFlow</span>
+                            <span class="tech-tag">Jupyter</span>
+                        </div>
+                        <a href="#" class="btn btn-secondary">View Project</a>
+                    </div>
+                </div>
+
+                <div class="project-card animate-fade-in-up">
+                    <div class="project-image">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">NeuroMetric Analytics</h3>
+                        <p class="project-description">
+                            Healthcare platform for NMOSD patients providing personalized surveys 
+                            and data-driven insights for rare disease management.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">HTML/CSS</span>
+                            <span class="tech-tag">Healthcare</span>
+                        </div>
+                        <a href="https://neurometric-analytics-bp23--danieldanque1.repl.co/" target="_blank" class="btn btn-secondary">View Project</a>
+                    </div>
+                </div>
+
+                <div class="project-card animate-fade-in-up">
+                    <div class="project-image">
+                        <i class="fas fa-atom"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Graphene Oxide Research</h3>
+                        <p class="project-description">
+                            Research on graphene oxide purity analysis and automated reactor systems 
+                            for optimized production processes.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Arduino</span>
+                            <span class="tech-tag">Raman Spectroscopy</span>
+                            <span class="tech-tag">Materials Science</span>
+                        </div>
+                        <a href="#" class="btn btn-secondary">View Research</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="animate-fade-in-up">Skills & Technologies</h2>
+            <div class="skills-grid">
+                <div class="skill-category animate-fade-in-up">
+                    <h4><i class="fas fa-code"></i> Programming</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">HTML/CSS</span>
+                        <span class="skill-tag">Java</span>
+                    </div>
+                </div>
+
+                <div class="skill-category animate-fade-in-up">
+                    <h4><i class="fas fa-tools"></i> Tools & Platforms</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">GitHub</span>
+                        <span class="skill-tag">Jupyter</span>
+                        <span class="skill-tag">Google Colab</span>
+                        <span class="skill-tag">Arduino</span>
+                        <span class="skill-tag">Kaggle</span>
+                    </div>
+                </div>
+
+                <div class="skill-category animate-fade-in-up">
+                    <h4><i class="fas fa-microscope"></i> Research & Analysis</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Raman Spectroscopy</span>
+                        <span class="skill-tag">Data Cleaning</span>
+                        <span class="skill-tag">ML Modeling</span>
+                        <span class="skill-tag">Survey Design</span>
+                    </div>
+                </div>
+
+                <div class="skill-category animate-fade-in-up">
+                    <h4><i class="fas fa-users"></i> Soft Skills</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Team Leadership</span>
+                        <span class="skill-tag">Problem Solving</span>
+                        <span class="skill-tag">Analytical Communication</span>
+                        <span class="skill-tag">Creative Writing</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="animate-fade-in-up">Get In Touch</h2>
+            <div class="contact-grid">
+                <div class="contact-item animate-fade-in-up">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="contact-info">
+                        <h4>Email</h4>
+                        <p><a href="mailto:ahmaddayeh191@gmail.com">ahmaddayeh191@gmail.com</a></p>
+                        <p><a href="mailto:adaye@illinois.edu">adaye@illinois.edu</a></p>
+                    </div>
+                </div>
+
+                <div class="contact-item animate-fade-in-up">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div class="contact-info">
+                        <h4>Phone</h4>
+                        <p><a href="tel:+17739705576">+1 (773) 970-5576</a></p>
+                    </div>
+                </div>
+
+                <div class="contact-item animate-fade-in-up">
+                    <div class="contact-icon">
+                        <i class="fab fa-linkedin"></i>
+                    </div>
+                    <div class="contact-info">
+                        <h4>LinkedIn</h4>
+                        <p><a href="https://www.linkedin.com/in/ahmad-dayeh-482b7719b" target="_blank">Ahmad Dayeh</a></p>
+                    </div>
+                </div>
+
+                <div class="contact-item animate-fade-in-up">
+                    <div class="contact-icon">
+                        <i class="fab fa-github"></i>
+                    </div>
+                    <div class="contact-info">
+                        <h4>GitHub</h4>
+                        <p><a href="https://github.com/AhmadDayeh06" target="_blank">AhmadDayeh06</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <p>&copy; 2025 Ahmad Dayeh. All rights reserved.</p>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com/AhmadDayeh06" target="_blank" class="social-link">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/ahmad-dayeh-482b7719b" target="_blank" class="social-link">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="mailto:ahmaddayeh191@gmail.com" class="social-link">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
 </html>
-
-
-
-<!-- 
-    Extensions:
-    - Style your navbar so the style of the links change when you hover over them.
-    - Make sure all your external links open up into new tabs.
-    - Create a link that pops open the email browser with your email address in the to: field.
-    - Arrange your Projects into a creative interactive or animated photo gallery or slideshow.
-    - Add Javascript to make your portfolio more interactive. 
--->
